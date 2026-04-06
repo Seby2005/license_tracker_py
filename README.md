@@ -1,2 +1,2 @@
 # license_tracker_py
-This python project implements a license plate tracker using EasyOCR Python library and YOLO8vn.pt.
+A tiny Python utility that combines real‑time plate detection with a Kalman filter to keep license‑plate coordinates sorted and track them across frames. The core logic is wrapped in main(), while util.py handles OCR of the plates using EasyOCR and loads the pre‑trained YOLO.pt model for object detection. Useful for simple surveillance or monitoring applications that need accurate, ordered plate tracking without external dependencies.
